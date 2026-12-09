@@ -1,0 +1,9 @@
+# A write policy that admits no operation.
+#
+# A row that is absent makes the operation unreachable for proposals, so with
+# this file the agent can read and report and cannot propose or make a change to
+# an ad account. Point PAID_MEDIA_WRITE_POLICY_PATH at this file.
+#
+# To admit an operation later, copy its row from write-policy.example.toml into a
+# local, untracked config/write-policy.toml after following
+# docs/operations/live-write-runbook.md, and point the setting at that file.
